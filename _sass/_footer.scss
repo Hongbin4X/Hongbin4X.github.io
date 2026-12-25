@@ -91,6 +91,13 @@
   }
 }
 
+@font-face {
+  font-family: "Zhushi Signature";
+  src: url("../fonts/zhushi-light-signature.woff") format("woff");
+  font-weight: 300;
+  font-display: swap;
+}
+
 .personal-footer {
   clear: both;
   margin: 0 0 1em;
@@ -139,8 +146,9 @@
     border-radius: 6px;
     background: #fcf7f9;
     color: #865a6a;
-    font: italic 13px/1.5 Georgia, serif;
-    width: 320px;
+    font: 300 22px/1.5 "Zhushi Signature", serif;
+    letter-spacing: .06em;
+    width: max-content;
     max-width: calc(100vw - 32px);
     box-sizing: border-box;
     white-space: normal;

@@ -26,6 +26,9 @@
       </article>
     </div>
 
+    {% if page.permalink == "/" %}
+      {% include music.html %}
+    {% endif %}
     {% include scripts.html %}
 
   </body>
